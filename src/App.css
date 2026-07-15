@@ -1,0 +1,119 @@
+:root {
+  --azul-oscuro: #324851;    
+  --gris-concreto: #7da3a1;      
+  --verde-contenedores: #86ac41;     
+  --verde-exito: #52a173;     
+  --rojo-peligro: #e74c3c;         
+  --naranja-alerta: #e67e22;  
+  --para-detalles: #34675c;  
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--gris-concreto); 
+    font-family: 'Ubuntu', sans-serif;       
+    margin: 0;
+}
+
+.titulo-header {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    background-color: var(--gris-concreto);
+    padding: 0.8rem 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12);
+}
+
+.titulo-principal {
+    color: white;
+    text-transform: capitalize;
+    letter-spacing: 0.02em;
+    transition: color 0.3s ease; 
+    cursor: pointer; 
+}
+
+.titulo-principal:hover {
+	color: var(--azul-oscuro) !important;
+}
+
+.tabla-personalizada {
+    background-color: var(--para-detalles);
+    color: #fff;
+    border: 1px solid var(--azul-oscuro);
+    border-collapse: collapse;
+}
+
+.tabla-personalizada thead,
+.tabla-personalizada thead th {
+    background-color: var(--para-detalles) !important;
+    color: #fff !important;
+}
+
+
+.tabla-personalizada thead th {
+    border: 1px solid var(--para-detalles) !important;
+}
+
+.item-pagina .enlace-pagina {
+    border: 1px solid rgba(0,0,0,0.08);
+    color: #fff; 
+    background-color: var(--verde-contenedores);
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+    text-decoration: none;
+    border-radius: 0.375rem;
+}
+
+.item-pagina.disabled .enlace-pagina {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.estado {
+    display: inline-block;
+    padding: 0.35rem 0.65rem;
+    font-size: 0.9rem; 
+    font-weight: 700;
+    border-radius: 0.375rem;
+    line-height: 1;
+    text-align: center;
+}
+
+.estado-disponible {
+    background-color: var(--verde-exito) !important;
+    color: #fff !important;
+}
+.estado-bajo {
+    background-color: var(--naranja-alerta) !important;
+    color: #fff !important;
+}
+.estado-sin {
+    background-color: var(--rojo-peligro) !important;
+    color: #fff !important;
+}
+.btn-contenedor {
+    background-color: var(--verde-contenedores) !important;
+    color: #fff !important;
+    border: none !important;
+}
+.btn-contenedor:hover {
+    filter: brightness(1.1);
+}
+.btn-editar {
+    background-color: var(--naranja-alerta) !important;
+    color: #fff !important;
+    border: none !important;
+}
+.btn-eliminar {
+    background-color: var(--rojo-peligro) !important;
+    color: #fff !important;
+    border: none !important;
+}
